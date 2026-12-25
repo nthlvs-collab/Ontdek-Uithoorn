@@ -1,0 +1,111 @@
+/* Extern lettertype van Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+/* Algemene instellingen */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf7f0;
+    color: #302b24;
+    line-height: 1.6;m
+}
+
+/* Header */
+header {
+    background-image: url('afbeeldingen/uithoorn.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 42px;
+    color: white;
+    text-shadow: 2px 2px 6px black;
+}
+
+/* Centraal gedeelte */
+main {
+    padding: 15px;
+}
+
+/* Linkergedeelte */
+aside {
+    background-color: #e4ebdf;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+/* Rechtergedeelte */
+section {
+    background-color: #efe3ce;
+    padding: 20px;
+}
+
+/* Artikelen */
+article {
+    display: flow-root;
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+article img {
+    width: 35%;
+    max-width: 180px;
+    height: auto;
+    float: right;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+/* Kopteksten */
+h2, h3 {
+    color: #17382d;
+}
+
+/* Footer */
+footer {
+    background-color: #17382d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mediaquery voor grotere schermen */
+@media only screen and (min-width: 768px) {
+
+    main {
+        display: grid;
+        grid-template-columns: repeat(11, 1fr);
+        gap: 20px;
+    }
+
+    aside {
+        grid-column: span 2;
+        margin-bottom: 0;
+    }
+
+    section {
+        grid-column: span 9;
+    }
+
+    header {
+        min-height: 350px;
+    }
+
+    header h1 {
+        font-size: 64px;
+    }
+
+}
